@@ -68,11 +68,11 @@ export function Gallery() {
 
   return (
     <>
-      <div className="grid grid-cols-2 md:grid-cols-3 gap-4">
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
         {images.map((image, index) => (
           <div
             key={index}
-            className="aspect-[4/3] rounded-xl overflow-hidden cursor-pointer group relative"
+            className="aspect-[4/3] rounded-lg md:rounded-xl overflow-hidden cursor-pointer group relative"
             onClick={() => openLightbox(index)}
           >
             <img 
@@ -81,7 +81,7 @@ export function Gallery() {
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
             />
             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
-              <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-lg font-medium">
+              <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-base md:text-lg font-medium">
                 {t("gallery.view")}
               </span>
             </div>
@@ -95,14 +95,14 @@ export function Gallery() {
             onClick={closeLightbox}
             className="absolute top-4 right-4 text-white hover:text-amber-400 transition-colors"
           >
-            <X className="w-8 h-8" />
+            <X className="w-6 h-6 md:w-8 md:h-8" />
           </button>
 
           <button
             onClick={goToPrevious}
-            className="absolute left-4 text-white hover:text-amber-400 transition-colors"
+            className="absolute left-2 md:left-4 text-white hover:text-amber-400 transition-colors"
           >
-            <ChevronLeft className="w-12 h-12" />
+            <ChevronLeft className="w-10 h-10 md:w-12 md:h-12" />
           </button>
 
           <div className="max-w-6xl max-h-[90vh] mx-auto px-4">
@@ -111,16 +111,16 @@ export function Gallery() {
               alt={t(images[selectedIndex].titleKey)}
               className="max-w-full max-h-[80vh] object-contain rounded-lg"
             />
-            <p className="text-white text-center mt-4 text-lg">
+            <p className="text-white text-center mt-3 md:mt-4 text-base md:text-lg">
               {t(images[selectedIndex].titleKey)} ({selectedIndex + 1} / {images.length})
             </p>
           </div>
 
           <button
             onClick={goToNext}
-            className="absolute right-4 text-white hover:text-amber-400 transition-colors"
+            className="absolute right-2 md:right-4 text-white hover:text-amber-400 transition-colors"
           >
-            <ChevronRight className="w-12 h-12" />
+            <ChevronRight className="w-10 h-10 md:w-12 md:h-12" />
           </button>
         </div>
       )}

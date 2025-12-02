@@ -65,32 +65,32 @@ export function TestimonialsSection() {
   const testimonials = testimonialsData[language];
 
   return (
-    <section className="py-20 bg-slate-50">
-      <div className="max-w-7xl mx-auto px-6">
-        <div className="text-center mb-16">
-          <h3 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+    <section className="py-12 md:py-20 bg-slate-50">
+      <div className="max-w-7xl mx-auto px-4 md:px-6">
+        <div className="text-center mb-12 md:mb-16">
+          <h3 className="text-3xl md:text-5xl font-bold text-slate-900 mb-3 md:mb-4">
             {t("testimonials.title")}
           </h3>
-          <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+          <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto px-2">
             {t("testimonials.subtitle")}
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid md:grid-cols-3 gap-6 md:gap-8">
           {testimonials.map((testimonial, index) => (
             <Card key={index} className="border-0 shadow-lg hover:shadow-2xl transition-shadow duration-300">
-              <CardContent className="p-6">
-                <div className="flex gap-1 mb-4">
+              <CardContent className="p-5 md:p-6">
+                <div className="flex gap-1 mb-3 md:mb-4">
                   {[...Array(testimonial.rating)].map((_, i) => (
-                    <Star key={i} className="w-5 h-5 fill-amber-500 text-amber-500" />
+                    <Star key={i} className="w-4 h-4 md:w-5 md:h-5 fill-amber-500 text-amber-500" />
                   ))}
                 </div>
-                <p className="text-slate-700 mb-6 leading-relaxed italic">
+                <p className="text-sm md:text-base text-slate-700 mb-4 md:mb-6 leading-relaxed italic">
                   "{testimonial.text}"
                 </p>
-                <div className="border-t pt-4">
-                  <p className="font-bold text-slate-900">{testimonial.name}</p>
-                  <p className="text-sm text-slate-600">{testimonial.location}</p>
+                <div className="border-t pt-3 md:pt-4">
+                  <p className="font-bold text-sm md:text-base text-slate-900">{testimonial.name}</p>
+                  <p className="text-xs md:text-sm text-slate-600">{testimonial.location}</p>
                   <p className="text-xs text-slate-500 mt-1">{testimonial.date}</p>
                 </div>
               </CardContent>
@@ -98,11 +98,11 @@ export function TestimonialsSection() {
           ))}
         </div>
 
-        <div className="mt-12 text-center">
-          <div className="inline-flex items-center gap-2 bg-white rounded-full px-6 py-3 shadow-md">
-            <Star className="w-6 h-6 fill-amber-500 text-amber-500" />
-            <span className="font-bold text-2xl text-slate-900">5.0</span>
-            <span className="text-slate-600">· 127 {t("testimonials.reviews")}</span>
+        <div className="mt-10 md:mt-12 text-center">
+          <div className="inline-flex items-center gap-2 bg-white rounded-full px-5 md:px-6 py-2 md:py-3 shadow-md">
+            <Star className="w-5 h-5 md:w-6 md:h-6 fill-amber-500 text-amber-500" />
+            <span className="font-bold text-xl md:text-2xl text-slate-900">5.0</span>
+            <span className="text-sm md:text-base text-slate-600">· 127 {t("testimonials.reviews")}</span>
           </div>
         </div>
       </div>
