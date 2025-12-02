@@ -1,4 +1,3 @@
-
 import { createContext, useContext, useState, useEffect, ReactNode } from "react";
 
 type Language = "it" | "en";
@@ -60,7 +59,7 @@ const translations = {
     "amenities.bed": "Biancheria Premium",
     "amenities.bed.desc": "Lenzuola e asciugamani di alta qualità",
     "amenities.bath": "Bagni Moderni",
-    "amenities.bath.desc": "3.5 bagni completamente ristrutturati",
+    "amenities.bath.desc": "2 bagni completamente ristrutturati",
     "amenities.parking": "Parcheggio a 300m",
     "amenities.parking.desc": "Parcheggio coperto a pagamento a 300 metri",
     "amenities.privacy": "Privacy Totale",
@@ -178,7 +177,7 @@ const translations = {
     "amenities.bed": "Premium Linens",
     "amenities.bed.desc": "High-quality sheets and towels",
     "amenities.bath": "Modern Bathrooms",
-    "amenities.bath.desc": "3.5 completely renovated bathrooms",
+    "amenities.bath.desc": "2 completely renovated bathrooms",
     "amenities.parking": "Parking at 300m",
     "amenities.parking.desc": "Covered paid parking at 300 meters",
     "amenities.privacy": "Total Privacy",
