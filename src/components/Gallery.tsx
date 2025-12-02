@@ -33,8 +33,8 @@ export function Gallery() {
       titleKey: "image.bedroom"
     },
     {
-      url: "/cucina_cuoco_giovane.jpg",
-      titleKey: "image.kitchen"
+      url: "/pranzo_famiglia_italiana.jpg",
+      titleKey: "image.familyDining"
     },
     {
       url: "/entrance_with_people.jpg",
@@ -43,6 +43,10 @@ export function Gallery() {
     {
       url: "/ingresso-piano-terreno2.jpg",
       titleKey: "image.groundFloor"
+    },
+    {
+      url: "/stanza_con_bambini_tata1.jpg",
+      titleKey: "image.kidsRoom"
     }
   ];
 

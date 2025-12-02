@@ -124,9 +124,10 @@ const translations = {
     "image.entrance": "Ingresso Illuminato",
     "image.roomView": "Vista Camera sul Lago",
     "image.bedroom": "Camera da Letto Luxury",
-    "image.kitchen": "Cucina Gourmet",
+    "image.familyDining": "Pranzo in Famiglia",
     "image.entranceWithPeople": "Ingresso Villa",
-    "image.groundFloor": "Piano Terra"
+    "image.groundFloor": "Piano Terra",
+    "image.kidsRoom": "Stanza con Bambini"
   },
   en: {
     // Navigation
@@ -240,9 +241,10 @@ const translations = {
     "image.entrance": "Illuminated Entrance",
     "image.roomView": "Room View on the Lake",
     "image.bedroom": "Luxury Bedroom",
-    "image.kitchen": "Gourmet Kitchen",
+    "image.familyDining": "Family Dining",
     "image.entranceWithPeople": "Villa Entrance",
-    "image.groundFloor": "Ground Floor"
+    "image.groundFloor": "Ground Floor",
+    "image.kidsRoom": "Kids Room"
   }
 };
 
