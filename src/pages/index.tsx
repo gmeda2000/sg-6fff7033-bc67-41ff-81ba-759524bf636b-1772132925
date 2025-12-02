@@ -280,8 +280,8 @@ export default function HomePage() {
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
               <div className="relative h-64 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1530870110042-98b2cb110834?w=800" 
-                  alt="Sport acquatici" 
+                  src="/wakesurf_modella_gif.png" 
+                  alt="Sport acquatici wakesurf" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-cyan-900/60 to-transparent" />
