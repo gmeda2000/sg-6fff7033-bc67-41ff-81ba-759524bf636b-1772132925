@@ -1,4 +1,3 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Calendar, MapPin, Users, Waves, Mountain, Sparkles, Ship, Camera, Home, Wine } from "lucide-react";
@@ -239,20 +238,20 @@ export default function HomePage() {
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
               <div className="relative h-64 overflow-hidden">
                 <img 
-                  src="/greenway-lago-como-kaAH--trecking.jpg" 
-                  alt="Trekking panoramico Greenway Lago di Como" 
+                  src="/Fuochi-San-Giovanni-150627-121_1_.webp" 
+                  alt="Fuochi d'artificio San Giovanni" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-green-900/60 to-transparent" />
-                <Mountain className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
+                <div className="absolute inset-0 bg-gradient-to-t from-purple-900/60 to-transparent" />
+                <Sparkles className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
-                  Trekking Panoramico
+                  Eventi Culturali e Feste Locali
                 </h4>
                 <p className="text-slate-600 leading-relaxed">
-                  Percorsi escursionistici mozzafiato tra le montagne con guide esperte. 
-                  Dal sentiero del viandante alle vette più panoramiche.
+                  Vivi le tradizioni locali con sagre, concerti e i famosi fuochi d'artificio 
+                  di San Giovanni. Eventi unici durante tutto l'anno.
                 </p>
               </CardContent>
             </Card>
