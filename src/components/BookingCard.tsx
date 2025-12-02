@@ -18,14 +18,6 @@ export function BookingCard() {
           <p className="text-lg text-slate-700 leading-relaxed">
             Prenota direttamente su Airbnb per garantire disponibilità e assistenza completa
           </p>
-          
-          <div className="py-4">
-            <div className="inline-flex items-center gap-2 text-amber-700 mb-2">
-              <span className="text-4xl font-bold">€350</span>
-              <span className="text-lg text-slate-600">/notte</span>
-            </div>
-            <p className="text-sm text-slate-500">3 camere · 6 ospiti · 3.5 bagni</p>
-          </div>
         </div>
 
         <Button 
@@ -47,11 +39,7 @@ export function BookingCard() {
           <ExternalLink className="ml-2 w-5 h-5" />
         </Button>
 
-        <p className="text-sm text-slate-600 pt-4 border-t">
-          ⭐ <strong>5.0</strong> · 127 recensioni verificate su Airbnb
-        </p>
-
-        <p className="text-xs text-slate-500">
+        <p className="text-xs text-slate-500 pt-4 border-t">
           Prenota con fiducia attraverso la piattaforma Airbnb con protezione pagamenti e assistenza 24/7
         </p>
       </CardContent>
