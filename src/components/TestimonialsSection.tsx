@@ -1,4 +1,3 @@
-
 import { Star } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 
@@ -10,27 +9,27 @@ interface Testimonial {
   date: string;
 }
 
-const testimonials: Testimonial[] = [
+const testimonials = [
   {
-    name: "Marco & Sofia R.",
+    name: "Laura",
     location: "Milano, Italia",
     rating: 5,
-    text: "Un'esperienza indimenticabile! La villa supera ogni aspettativa. La vista sul lago è mozzafiato e ogni dettaglio è curato alla perfezione. Torneremo sicuramente!",
-    date: "Novembre 2025"
+    date: "Novembre 2024",
+    text: "Una posizione bellissima sul lago, con una vista mozzafiato. La villa è esattamente come nelle foto, pulita e confortevole. Il giardino è curatissimo e la piscina è perfetta per rilassarsi. Consigliato per chi cerca tranquillità e comfort in un contesto da sogno."
   },
   {
-    name: "James & Emily W.",
-    location: "London, UK",
+    name: "Benedikt",
+    location: "Germania",
     rating: 5,
-    text: "Absolutely stunning property! The perfect blend of luxury and comfort. The infinity pool with lake views is simply breathtaking. Best vacation ever!",
-    date: "Ottobre 2025"
+    date: "Agosto 2024",
+    text: "The location is absolutely spectacular with stunning views of Lake Como. The villa exceeded our expectations - spacious, clean, and beautifully decorated. The hosts were incredibly welcoming and provided excellent recommendations for restaurants and activities. We can't wait to return!"
   },
   {
-    name: "Pierre & Marie D.",
-    location: "Paris, France",
+    name: "Matteo",
+    location: "Roma, Italia",
     rating: 5,
-    text: "Une villa exceptionnelle dans un cadre idyllique. L'accueil était parfait et la propriété encore plus belle qu'en photos. Une adresse que nous recommandons vivement!",
-    date: "Settembre 2025"
+    date: "Luglio 2024",
+    text: "Esperienza perfetta! La villa è un piccolo paradiso con una location privilegiata. Abbiamo apprezzato molto la privacy, gli spazi esterni e l'attenzione ai dettagli. I proprietari sono stati disponibilissimi e ci hanno fatto sentire come a casa. Assolutamente da ripetere!"
   }
 ];
 
