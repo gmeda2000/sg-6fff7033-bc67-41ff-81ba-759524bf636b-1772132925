@@ -1,3 +1,4 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Calendar, MapPin, Users, Waves, Mountain, Sparkles, Ship, Camera, Home, Wine } from "lucide-react";
@@ -32,8 +33,12 @@ export default function HomePage() {
 
       {/* Hero Section */}
       <section className="relative h-screen flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-amber-900">
-          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1920')] bg-cover bg-center opacity-40" />
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900/60 via-slate-800/50 to-amber-900/60">
+          <img 
+            src="/villa_corretta.png" 
+            alt="Villa Serenità" 
+            className="w-full h-full object-cover"
+          />
         </div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-6">
           <MapPin className="w-12 h-12 mx-auto mb-4 text-amber-400" />
@@ -104,9 +109,11 @@ export default function HomePage() {
           <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
             <div>
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
-                <div className="w-full h-full bg-gradient-to-br from-slate-300 to-slate-400 flex items-center justify-center">
-                  <Camera className="w-16 h-16 text-slate-500" />
-                </div>
+                <img 
+                  src="/giardino_con_modelle.jpg" 
+                  alt="Giardino Villa Serenità" 
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
             <div>
@@ -146,6 +153,49 @@ export default function HomePage() {
               </ul>
             </div>
           </div>
+
+          {/* Second Feature Block */}
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="order-2 md:order-1">
+              <h4 className="text-3xl font-bold text-slate-900 mb-6">
+                Atmosfera Magica di Sera
+              </h4>
+              <p className="text-lg text-slate-700 mb-6 leading-relaxed">
+                La villa si trasforma al calar del sole, con un'illuminazione studiata che 
+                esalta l'architettura e crea un'atmosfera romantica e suggestiva. Il giardino 
+                illuminato e la piscina a sfioro rendono le serate indimenticabili.
+              </p>
+              <ul className="space-y-4">
+                <li className="flex items-start gap-3">
+                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-2 h-2 rounded-full bg-amber-700" />
+                  </div>
+                  <span className="text-slate-700">Illuminazione architettonica personalizzata</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-2 h-2 rounded-full bg-amber-700" />
+                  </div>
+                  <span className="text-slate-700">Area lounge esterna con camino</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-2 h-2 rounded-full bg-amber-700" />
+                  </div>
+                  <span className="text-slate-700">Vista notturna mozzafiato sul lago</span>
+                </li>
+              </ul>
+            </div>
+            <div className="order-1 md:order-2">
+              <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+                <img 
+                  src="/villa_rosa_night.jpg" 
+                  alt="Villa di notte" 
+                  className="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -166,9 +216,14 @@ export default function HomePage() {
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
-              <div className="relative h-64 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
-                <Ship className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800')] bg-cover bg-center opacity-30" />
+              <div className="relative h-64 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800" 
+                  alt="Giro in barca" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-blue-900/60 to-transparent" />
+                <Ship className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
@@ -182,9 +237,14 @@ export default function HomePage() {
             </Card>
 
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
-              <div className="relative h-64 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center overflow-hidden">
-                <Mountain className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1551632811-561732d1e306?w=800')] bg-cover bg-center opacity-30" />
+              <div className="relative h-64 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=800" 
+                  alt="Trekking" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-green-900/60 to-transparent" />
+                <Mountain className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
@@ -198,9 +258,14 @@ export default function HomePage() {
             </Card>
 
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
-              <div className="relative h-64 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center overflow-hidden">
-                <Sparkles className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=800')] bg-cover bg-center opacity-30" />
+              <div className="relative h-64 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=800" 
+                  alt="Fuochi d'artificio" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-purple-900/60 to-transparent" />
+                <Sparkles className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
@@ -214,9 +279,14 @@ export default function HomePage() {
             </Card>
 
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
-              <div className="relative h-64 bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center overflow-hidden">
-                <Home className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800')] bg-cover bg-center opacity-30" />
+              <div className="relative h-64 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" 
+                  alt="Ville storiche" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-amber-900/60 to-transparent" />
+                <Home className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
@@ -230,9 +300,14 @@ export default function HomePage() {
             </Card>
 
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
-              <div className="relative h-64 bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center overflow-hidden">
-                <Waves className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1530870110042-98b2cb110834?w=800')] bg-cover bg-center opacity-30" />
+              <div className="relative h-64 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1530870110042-98b2cb110834?w=800" 
+                  alt="Sport acquatici" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-cyan-900/60 to-transparent" />
+                <Waves className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
@@ -246,9 +321,14 @@ export default function HomePage() {
             </Card>
 
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
-              <div className="relative h-64 bg-gradient-to-br from-rose-400 to-rose-600 flex items-center justify-center overflow-hidden">
-                <Wine className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
-                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800')] bg-cover bg-center opacity-30" />
+              <div className="relative h-64 overflow-hidden">
+                <img 
+                  src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800" 
+                  alt="Degustazioni" 
+                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-rose-900/60 to-transparent" />
+                <Wine className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
@@ -305,8 +385,12 @@ export default function HomePage() {
       </section>
 
       {/* Call to Action */}
-      <section className="py-20 bg-gradient-to-br from-slate-900 via-amber-900 to-slate-900 text-white relative overflow-hidden">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1920')] bg-cover bg-center opacity-20" />
+      <section className="py-20 bg-gradient-to-br from-slate-900/80 via-amber-900/80 to-slate-900/80 text-white relative overflow-hidden">
+        <img 
+          src="/cancello_luminoso_lampioni.jpg" 
+          alt="Ingresso villa" 
+          className="absolute inset-0 w-full h-full object-cover opacity-40"
+        />
         <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
           <h3 className="text-4xl md:text-5xl font-bold mb-6">
             Pronto per la Tua Fuga di Lusso?

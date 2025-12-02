@@ -1,20 +1,31 @@
 
 import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
-import { Button } from "@/components/ui/button";
 
 const images = [
   {
-    url: "https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1200",
-    title: "Vista Panoramica"
+    url: "/villa_corretta.png",
+    title: "Vista Principale Villa"
+  },
+  {
+    url: "/villa_rosa_night.jpg",
+    title: "Villa di Notte"
+  },
+  {
+    url: "/giardino_con_modelle.jpg",
+    title: "Giardino Panoramico"
+  },
+  {
+    url: "/cancello_luminoso_lampioni.jpg",
+    title: "Ingresso Illuminato"
+  },
+  {
+    url: "/vista_camera_barca_piccola.jpg",
+    title: "Vista Camera sul Lago"
   },
   {
     url: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200",
     title: "Piscina Infinity"
-  },
-  {
-    url: "https://images.unsplash.com/photo-1615529182904-14819c35db37?w=1200",
-    title: "Camera Padronale"
   },
   {
     url: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200",
@@ -22,11 +33,11 @@ const images = [
   },
   {
     url: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200",
-    title: "Soggiorno"
+    title: "Soggiorno Elegante"
   },
   {
     url: "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200",
-    title: "Terrazza"
+    title: "Terrazza Vista Lago"
   }
 ];
 
@@ -62,9 +73,11 @@ export function Gallery() {
             className="aspect-[4/3] rounded-xl overflow-hidden cursor-pointer group relative"
             onClick={() => openLightbox(index)}
           >
-            <div className="absolute inset-0 bg-gradient-to-br from-slate-300 to-slate-400 flex items-center justify-center">
-              <div className="text-slate-600 text-lg font-medium">{image.title}</div>
-            </div>
+            <img 
+              src={image.url} 
+              alt={image.title}
+              className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
+            />
             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
               <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-lg font-medium">
                 Visualizza
@@ -91,11 +104,13 @@ export function Gallery() {
           </button>
 
           <div className="max-w-6xl max-h-[90vh] mx-auto px-4">
-            <div className="aspect-[16/10] bg-gradient-to-br from-slate-700 to-slate-800 rounded-lg flex items-center justify-center">
-              <div className="text-white text-2xl font-medium">{images[selectedIndex].title}</div>
-            </div>
+            <img 
+              src={images[selectedIndex].url}
+              alt={images[selectedIndex].title}
+              className="max-w-full max-h-[80vh] object-contain rounded-lg"
+            />
             <p className="text-white text-center mt-4 text-lg">
-              {selectedIndex + 1} / {images.length}
+              {images[selectedIndex].title} ({selectedIndex + 1} / {images.length})
             </p>
           </div>
 
