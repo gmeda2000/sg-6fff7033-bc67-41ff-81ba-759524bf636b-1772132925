@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -35,10 +34,6 @@ export function Gallery() {
     {
       url: "/pranzo_famiglia_italiana.jpg",
       titleKey: "image.familyDining"
-    },
-    {
-      url: "/entrance_with_people.jpg",
-      titleKey: "image.entranceWithPeople"
     },
     {
       url: "/ingresso-piano-terreno2.jpg",
