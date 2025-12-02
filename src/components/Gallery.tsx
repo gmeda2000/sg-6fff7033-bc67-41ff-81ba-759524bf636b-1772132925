@@ -1,47 +1,50 @@
+
 import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
-
-const images = [
-  {
-    url: "/villa_corretta.png",
-    title: "Vista Principale Villa"
-  },
-  {
-    url: "/villa_rosa_night.jpg",
-    title: "Villa di Notte"
-  },
-  {
-    url: "/giardino_con_modelle.jpg",
-    title: "Giardino Panoramico"
-  },
-  {
-    url: "/cancello_luminoso_lampioni.jpg",
-    title: "Ingresso Illuminato"
-  },
-  {
-    url: "/vista_camera_barca_piccola.jpg",
-    title: "Vista Camera sul Lago"
-  },
-  {
-    url: "/camera_letto_5stelle.jpg",
-    title: "Camera da Letto Luxury"
-  },
-  {
-    url: "/cucina_cuoco_giovane.jpg",
-    title: "Cucina Gourmet"
-  },
-  {
-    url: "/entrance_with_people.jpg",
-    title: "Ingresso Villa"
-  },
-  {
-    url: "/ingresso-piano-terreno2.jpg",
-    title: "Piano Terra"
-  }
-];
+import { useLanguage } from "@/contexts/LanguageContext";
 
 export function Gallery() {
+  const { t } = useLanguage();
   const [selectedIndex, setSelectedIndex] = useState<number | null>(null);
+
+  const images = [
+    {
+      url: "/villa_corretta.png",
+      titleKey: "image.mainView"
+    },
+    {
+      url: "/villa_rosa_night.jpg",
+      titleKey: "image.nightView"
+    },
+    {
+      url: "/giardino_con_modelle.jpg",
+      titleKey: "image.garden"
+    },
+    {
+      url: "/cancello_luminoso_lampioni.jpg",
+      titleKey: "image.entrance"
+    },
+    {
+      url: "/vista_camera_barca_piccola.jpg",
+      titleKey: "image.roomView"
+    },
+    {
+      url: "/camera_letto_5stelle.jpg",
+      titleKey: "image.bedroom"
+    },
+    {
+      url: "/cucina_cuoco_giovane.jpg",
+      titleKey: "image.kitchen"
+    },
+    {
+      url: "/entrance_with_people.jpg",
+      titleKey: "image.entranceWithPeople"
+    },
+    {
+      url: "/ingresso-piano-terreno2.jpg",
+      titleKey: "image.groundFloor"
+    }
+  ];
 
   const openLightbox = (index: number) => {
     setSelectedIndex(index);
@@ -74,12 +77,12 @@ export function Gallery() {
           >
             <img 
               src={image.url} 
-              alt={image.title}
+              alt={t(image.titleKey)}
               className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
             />
             <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-all duration-300 flex items-center justify-center">
               <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-lg font-medium">
-                Visualizza
+                {t("gallery.view")}
               </span>
             </div>
           </div>
@@ -105,11 +108,11 @@ export function Gallery() {
           <div className="max-w-6xl max-h-[90vh] mx-auto px-4">
             <img 
               src={images[selectedIndex].url}
-              alt={images[selectedIndex].title}
+              alt={t(images[selectedIndex].titleKey)}
               className="max-w-full max-h-[80vh] object-contain rounded-lg"
             />
             <p className="text-white text-center mt-4 text-lg">
-              {images[selectedIndex].title} ({selectedIndex + 1} / {images.length})
+              {t(images[selectedIndex].titleKey)} ({selectedIndex + 1} / {images.length})
             </p>
           </div>
 
