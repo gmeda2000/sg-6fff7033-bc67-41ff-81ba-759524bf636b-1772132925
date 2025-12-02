@@ -127,7 +127,8 @@ const translations = {
     "image.familyDining": "Pranzo in Famiglia",
     "image.entranceWithPeople": "Ingresso Villa",
     "image.groundFloor": "Piano Terra",
-    "image.kidsRoom": "Stanza con Bambini"
+    "image.kidsRoom": "Stanza con Bambini",
+    "image.kitchenChef": "Cucina con Chef"
   },
   en: {
     // Navigation
@@ -244,7 +245,8 @@ const translations = {
     "image.familyDining": "Family Dining",
     "image.entranceWithPeople": "Villa Entrance",
     "image.groundFloor": "Ground Floor",
-    "image.kidsRoom": "Kids Room"
+    "image.kidsRoom": "Kids Room",
+    "image.kitchenChef": "Kitchen with Chef"
   }
 };
 

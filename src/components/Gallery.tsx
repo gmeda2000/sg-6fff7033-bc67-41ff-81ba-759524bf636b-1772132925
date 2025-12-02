@@ -36,8 +36,8 @@ export function Gallery() {
       titleKey: "image.familyDining"
     },
     {
-      url: "/ingresso-piano-terreno2.jpg",
-      titleKey: "image.groundFloor"
+      url: "/cucina_cuoco_giovane.jpg",
+      titleKey: "image.kitchenChef"
     },
     {
       url: "/stanza_con_bambini_tata1.jpg",
