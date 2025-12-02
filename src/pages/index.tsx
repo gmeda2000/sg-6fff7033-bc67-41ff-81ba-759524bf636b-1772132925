@@ -1,12 +1,15 @@
+
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Calendar, MapPin, Users, Waves, Mountain, Sparkles, Ship, Camera, Home, Wine } from "lucide-react";
+import { Calendar, MapPin, Users, Waves, Mountain, Sparkles, Ship, Camera, Home, Wine, ExternalLink } from "lucide-react";
 import Link from "next/link";
 import { BookingCard } from "@/components/BookingCard";
 import { Gallery } from "@/components/Gallery";
 import { LocationMap } from "@/components/LocationMap";
 import { AmenitiesSection } from "@/components/AmenitiesSection";
 import { TestimonialsSection } from "@/components/TestimonialsSection";
+
+const AIRBNB_URL = "https://www.airbnb.it/rooms/23968154";
 
 export default function HomePage() {
   return (
@@ -16,15 +19,20 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2">
             <Home className="w-6 h-6 text-amber-700" />
-            <h1 className="text-2xl font-bold text-slate-900">Villa Serenità</h1>
+            <h1 className="text-2xl font-bold text-slate-900">Piccola villa sul lago</h1>
           </div>
           <div className="hidden md:flex items-center gap-8">
             <a href="#villa" className="text-slate-700 hover:text-amber-700 transition-colors">La Villa</a>
             <a href="#experiences" className="text-slate-700 hover:text-amber-700 transition-colors">Esperienze</a>
             <a href="#gallery" className="text-slate-700 hover:text-amber-700 transition-colors">Galleria</a>
-            <a href="#contact" className="text-slate-700 hover:text-amber-700 transition-colors">Contatti</a>
+            <a href={AIRBNB_URL} target="_blank" rel="noopener noreferrer" className="text-slate-700 hover:text-amber-700 transition-colors flex items-center gap-1">
+              Contatti <ExternalLink className="w-4 h-4" />
+            </a>
           </div>
-          <Button className="bg-amber-700 hover:bg-amber-800 text-white">
+          <Button 
+            className="bg-amber-700 hover:bg-amber-800 text-white"
+            onClick={() => window.open(AIRBNB_URL, "_blank")}
+          >
             Prenota Ora
           </Button>
         </div>
@@ -35,30 +43,39 @@ export default function HomePage() {
         <div className="absolute inset-0 bg-gradient-to-br from-slate-900/60 via-slate-800/50 to-amber-900/60">
           <img 
             src="/villa_corretta.png" 
-            alt="Villa Serenità" 
+            alt="Piccola villa sul lago" 
             className="w-full h-full object-cover"
           />
         </div>
         <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-6">
           <MapPin className="w-12 h-12 mx-auto mb-4 text-amber-400" />
           <h2 className="text-6xl md:text-7xl font-bold mb-6 tracking-tight">
-            Villa Serenità
+            Piccola villa sul lago
           </h2>
           <p className="text-2xl md:text-3xl mb-4 text-slate-200 font-light">
-            Lusso Esclusivo sul Lago di Como
+            Un'Esperienza Privata ed Esclusiva sul Lago di Como
           </p>
           <p className="text-lg md:text-xl mb-12 text-slate-300 max-w-2xl mx-auto">
-            Una dimora storica con vista mozzafiato, piscina privata e accesso diretto al lago. 
-            L'esperienza italiana che hai sempre sognato.
+            Una dimora intima con vista mozzafiato e accesso diretto al lago. 
+            Il rifugio perfetto per chi cerca privacy e autenticità.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-amber-600 hover:bg-amber-700 text-white text-lg px-8 py-6">
+            <Button 
+              size="lg" 
+              className="bg-amber-600 hover:bg-amber-700 text-white text-lg px-8 py-6"
+              onClick={() => window.open(AIRBNB_URL, "_blank")}
+            >
               <Calendar className="mr-2 w-5 h-5" />
               Verifica Disponibilità
             </Button>
-            <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 text-lg px-8 py-6">
-              <Camera className="mr-2 w-5 h-5" />
-              Tour Virtuale
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="border-2 border-white text-white hover:bg-white/10 text-lg px-8 py-6"
+              onClick={() => window.open(AIRBNB_URL, "_blank")}
+            >
+              <ExternalLink className="mr-2 w-5 h-5" />
+              Maggiori Informazioni
             </Button>
           </div>
         </div>
@@ -98,10 +115,10 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto px-6">
           <div className="text-center mb-16">
             <h3 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
-              La Villa dei Tuoi Sogni
+              La Tua Casa sul Lago
             </h3>
             <p className="text-xl text-slate-600 max-w-2xl mx-auto">
-              Ogni dettaglio è stato curato per offrirti un'esperienza indimenticabile
+              Un rifugio privato dove ogni dettaglio è pensato per il tuo benessere
             </p>
           </div>
 
@@ -110,44 +127,44 @@ export default function HomePage() {
               <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
                 <img 
                   src="/giardino_con_modelle.jpg" 
-                  alt="Giardino Villa Serenità" 
+                  alt="Giardino Piccola villa sul lago" 
                   className="w-full h-full object-cover"
                 />
               </div>
             </div>
             <div>
               <h4 className="text-3xl font-bold text-slate-900 mb-6">
-                Eleganza Senza Tempo
+                Privacy ed Eleganza
               </h4>
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
-                Villa Serenità è una proprietà storica completamente ristrutturata che combina 
-                il fascino dell'architettura italiana con tutti i comfort moderni. La vista 
-                panoramica sul lago e sulle montagne circostanti ti lascerà senza fiato.
+                Una proprietà intima e riservata, perfetta per chi cerca un'esperienza autentica 
+                sul Lago di Como. La vista panoramica sul lago e sulle montagne circostanti 
+                ti lascerà senza fiato in totale privacy.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
                   <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
                     <div className="w-2 h-2 rounded-full bg-amber-700" />
                   </div>
-                  <span className="text-slate-700">Piscina infinity con vista lago</span>
+                  <span className="text-slate-700">Terrazza panoramica con vista lago</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
                     <div className="w-2 h-2 rounded-full bg-amber-700" />
                   </div>
-                  <span className="text-slate-700">Terrazza panoramica di 100m²</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
-                    <div className="w-2 h-2 rounded-full bg-amber-700" />
-                  </div>
-                  <span className="text-slate-700">Cucina gourmet completamente attrezzata</span>
+                  <span className="text-slate-700">Cucina completamente attrezzata</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
                     <div className="w-2 h-2 rounded-full bg-amber-700" />
                   </div>
                   <span className="text-slate-700">Accesso privato al lago</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-2 h-2 rounded-full bg-amber-700" />
+                  </div>
+                  <span className="text-slate-700">Esperienza molto privata e riservata</span>
                 </li>
               </ul>
             </div>
@@ -162,7 +179,7 @@ export default function HomePage() {
               <p className="text-lg text-slate-700 mb-6 leading-relaxed">
                 La villa si trasforma al calar del sole, con un'illuminazione studiata che 
                 esalta l'architettura e crea un'atmosfera romantica e suggestiva. Il giardino 
-                illuminato e la piscina a sfioro rendono le serate indimenticabili.
+                illuminato rende le serate indimenticabili.
               </p>
               <ul className="space-y-4">
                 <li className="flex items-start gap-3">
@@ -175,7 +192,7 @@ export default function HomePage() {
                   <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
                     <div className="w-2 h-2 rounded-full bg-amber-700" />
                   </div>
-                  <span className="text-slate-700">Area lounge esterna con camino</span>
+                  <span className="text-slate-700">Area lounge esterna per momenti di relax</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
@@ -392,18 +409,28 @@ export default function HomePage() {
         />
         <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
           <h3 className="text-4xl md:text-5xl font-bold mb-6">
-            Pronto per la Tua Fuga di Lusso?
+            Pronto per la Tua Esperienza Privata?
           </h3>
           <p className="text-xl mb-10 text-slate-200">
-            Contattaci per prenotare la tua esperienza esclusiva sul Lago di Como
+            Contattaci per prenotare il tuo soggiorno esclusivo sul Lago di Como
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-amber-600 hover:bg-amber-700 text-white text-lg px-8 py-6">
+            <Button 
+              size="lg" 
+              className="bg-amber-600 hover:bg-amber-700 text-white text-lg px-8 py-6"
+              onClick={() => window.open(AIRBNB_URL, "_blank")}
+            >
               <Calendar className="mr-2 w-5 h-5" />
-              Richiedi Disponibilità
+              Prenota su Airbnb
             </Button>
-            <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 text-lg px-8 py-6">
-              Scarica Brochure
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="border-2 border-white text-white hover:bg-white/10 text-lg px-8 py-6"
+              onClick={() => window.open(AIRBNB_URL, "_blank")}
+            >
+              <ExternalLink className="mr-2 w-5 h-5" />
+              Maggiori Informazioni
             </Button>
           </div>
         </div>
@@ -416,24 +443,31 @@ export default function HomePage() {
             <div>
               <div className="flex items-center gap-2 mb-4">
                 <Home className="w-6 h-6 text-amber-400" />
-                <h5 className="text-xl font-bold">Villa Serenità</h5>
+                <h5 className="text-xl font-bold">Piccola villa sul lago</h5>
               </div>
               <p className="text-slate-400">
-                Lusso esclusivo sul Lago di Como
+                Un'esperienza privata ed esclusiva sul Lago di Como
               </p>
             </div>
             <div>
-              <h6 className="font-bold mb-4">Contatti</h6>
-              <p className="text-slate-400 mb-2">info@villaserenita.com</p>
-              <p className="text-slate-400">+39 031 123 4567</p>
+              <h6 className="font-bold mb-4">Prenota e Informazioni</h6>
+              <a 
+                href={AIRBNB_URL} 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="text-slate-400 hover:text-amber-400 transition-colors flex items-center gap-2"
+              >
+                Visita su Airbnb <ExternalLink className="w-4 h-4" />
+              </a>
             </div>
             <div>
-              <h6 className="font-bold mb-4">Seguici</h6>
-              <p className="text-slate-400">Instagram | Facebook | Pinterest</p>
+              <h6 className="font-bold mb-4">Informazioni Utili</h6>
+              <p className="text-slate-400 text-sm mb-2">Parcheggio a pagamento coperto a 300m dalla villa</p>
+              <p className="text-slate-400 text-sm">Lago di Como, Italia</p>
             </div>
           </div>
           <div className="border-t border-slate-800 pt-8 text-center text-slate-400">
-            <p>© 2025 Villa Serenità. Tutti i diritti riservati.</p>
+            <p>© 2025 Piccola villa sul lago. Tutti i diritti riservati.</p>
           </div>
         </div>
       </footer>
