@@ -259,8 +259,8 @@ export default function HomePage() {
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
               <div className="relative h-64 overflow-hidden">
                 <img 
-                  src="/greenway-lago-como-kaAH--trecking.jpg" 
-                  alt="Trekking Greenway Lago di Como" 
+                  src="/copertina-2-1-panorama.jpg" 
+                  alt="Panorami mozzafiato Lago di Como" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-green-900/60 to-transparent" />
