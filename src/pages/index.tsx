@@ -107,7 +107,7 @@ export default function HomePage() {
               <div className="text-sm md:text-base text-slate-600">{t("info.guests")}</div>
             </div>
             <div className="text-center">
-              <div className="text-3xl md:text-4xl font-bold text-amber-700 mb-2">3.5</div>
+              <div className="text-3xl md:text-4xl font-bold text-amber-700 mb-2">2</div>
               <div className="text-sm md:text-base text-slate-600">{t("info.bathrooms")}</div>
             </div>
             <div className="text-center">
