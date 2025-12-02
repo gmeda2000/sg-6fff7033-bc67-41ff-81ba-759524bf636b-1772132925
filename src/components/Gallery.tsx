@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
@@ -24,20 +23,20 @@ const images = [
     title: "Vista Camera sul Lago"
   },
   {
-    url: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1200",
-    title: "Piscina Infinity"
+    url: "/camera_letto_5stelle.jpg",
+    title: "Camera da Letto Luxury"
   },
   {
-    url: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1200",
+    url: "/cucina_cuoco_giovane.jpg",
     title: "Cucina Gourmet"
   },
   {
-    url: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200",
-    title: "Soggiorno Elegante"
+    url: "/entrance_with_people.jpg",
+    title: "Ingresso Villa"
   },
   {
-    url: "https://images.unsplash.com/photo-1598928506311-c55ded91a20c?w=1200",
-    title: "Terrazza Vista Lago"
+    url: "/ingresso-piano-terreno2.jpg",
+    title: "Piano Terra"
   }
 ];
 
