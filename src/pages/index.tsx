@@ -1,8 +1,10 @@
-
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Calendar, MapPin, Users, Waves, Mountain, Sparkles, Ship, Camera, Home, Wine } from "lucide-react";
 import Link from "next/link";
+import { BookingCard } from "@/components/BookingCard";
+import { Gallery } from "@/components/Gallery";
+import { LocationMap } from "@/components/LocationMap";
 
 export default function HomePage() {
   return (
