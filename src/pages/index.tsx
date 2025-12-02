@@ -1,21 +1,312 @@
-import React from 'react'
-import Head from 'next/head'
 
-export default function Home() {
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Calendar, MapPin, Users, Waves, Mountain, Sparkles, Ship, Camera, Home, Wine } from "lucide-react";
+import Link from "next/link";
+
+export default function HomePage() {
   return (
-    <>
-      <Head>
-        <title>Hello World</title>
-        <meta name="description" content="Welcome to my app" />
-        <link rel="icon" href="/favicon.ico" />
-      </Head>
-
-      <main className="min-h-screen bg-background flex items-center justify-center">
-        <div className="text-center space-y-4">
-          <h1 className="text-4xl font-bold text-foreground">Hello World</h1>
-          <p className="text-lg text-muted-foreground">This is going to be your softgen app, start by describing your project.</p>
+    <div className="min-h-screen bg-slate-50">
+      {/* Navigation */}
+      <nav className="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-slate-200">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+          <div className="flex items-center gap-2">
+            <Home className="w-6 h-6 text-amber-700" />
+            <h1 className="text-2xl font-bold text-slate-900">Villa Serenità</h1>
+          </div>
+          <div className="hidden md:flex items-center gap-8">
+            <a href="#villa" className="text-slate-700 hover:text-amber-700 transition-colors">La Villa</a>
+            <a href="#experiences" className="text-slate-700 hover:text-amber-700 transition-colors">Esperienze</a>
+            <a href="#gallery" className="text-slate-700 hover:text-amber-700 transition-colors">Galleria</a>
+            <a href="#contact" className="text-slate-700 hover:text-amber-700 transition-colors">Contatti</a>
+          </div>
+          <Button className="bg-amber-700 hover:bg-amber-800 text-white">
+            Prenota Ora
+          </Button>
         </div>
-      </main>
-    </>
-  )
+      </nav>
+
+      {/* Hero Section */}
+      <section className="relative h-screen flex items-center justify-center overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-slate-900 via-slate-800 to-amber-900">
+          <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?w=1920')] bg-cover bg-center opacity-40" />
+        </div>
+        <div className="relative z-10 text-center text-white max-w-4xl mx-auto px-6">
+          <MapPin className="w-12 h-12 mx-auto mb-4 text-amber-400" />
+          <h2 className="text-6xl md:text-7xl font-bold mb-6 tracking-tight">
+            Villa Serenità
+          </h2>
+          <p className="text-2xl md:text-3xl mb-4 text-slate-200 font-light">
+            Lusso Esclusivo sul Lago di Como
+          </p>
+          <p className="text-lg md:text-xl mb-12 text-slate-300 max-w-2xl mx-auto">
+            Una dimora storica con vista mozzafiato, piscina privata e accesso diretto al lago. 
+            L'esperienza italiana che hai sempre sognato.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="bg-amber-600 hover:bg-amber-700 text-white text-lg px-8 py-6">
+              <Calendar className="mr-2 w-5 h-5" />
+              Verifica Disponibilità
+            </Button>
+            <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 text-lg px-8 py-6">
+              <Camera className="mr-2 w-5 h-5" />
+              Tour Virtuale
+            </Button>
+          </div>
+        </div>
+        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce">
+          <div className="w-6 h-10 border-2 border-white/50 rounded-full flex items-start justify-center p-2">
+            <div className="w-1 h-3 bg-white/50 rounded-full" />
+          </div>
+        </div>
+      </section>
+
+      {/* Quick Info */}
+      <section className="py-16 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div className="text-center">
+              <div className="text-4xl font-bold text-amber-700 mb-2">3</div>
+              <div className="text-slate-600">Camere da Letto</div>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-bold text-amber-700 mb-2">6</div>
+              <div className="text-slate-600">Ospiti</div>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-bold text-amber-700 mb-2">3.5</div>
+              <div className="text-slate-600">Bagni</div>
+            </div>
+            <div className="text-center">
+              <div className="text-4xl font-bold text-amber-700 mb-2">200m²</div>
+              <div className="text-slate-600">Spazio Interno</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Villa Features */}
+      <section id="villa" className="py-20 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h3 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              La Villa dei Tuoi Sogni
+            </h3>
+            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+              Ogni dettaglio è stato curato per offrirti un'esperienza indimenticabile
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 gap-12 items-center mb-16">
+            <div>
+              <div className="aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl">
+                <div className="w-full h-full bg-gradient-to-br from-slate-300 to-slate-400 flex items-center justify-center">
+                  <Camera className="w-16 h-16 text-slate-500" />
+                </div>
+              </div>
+            </div>
+            <div>
+              <h4 className="text-3xl font-bold text-slate-900 mb-6">
+                Eleganza Senza Tempo
+              </h4>
+              <p className="text-lg text-slate-700 mb-6 leading-relaxed">
+                Villa Serenità è una proprietà storica completamente ristrutturata che combina 
+                il fascino dell'architettura italiana con tutti i comfort moderni. La vista 
+                panoramica sul lago e sulle montagne circostanti ti lascerà senza fiato.
+              </p>
+              <ul className="space-y-4">
+                <li className="flex items-start gap-3">
+                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-2 h-2 rounded-full bg-amber-700" />
+                  </div>
+                  <span className="text-slate-700">Piscina infinity con vista lago</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-2 h-2 rounded-full bg-amber-700" />
+                  </div>
+                  <span className="text-slate-700">Terrazza panoramica di 100m²</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-2 h-2 rounded-full bg-amber-700" />
+                  </div>
+                  <span className="text-slate-700">Cucina gourmet completamente attrezzata</span>
+                </li>
+                <li className="flex items-start gap-3">
+                  <div className="w-6 h-6 rounded-full bg-amber-100 flex items-center justify-center flex-shrink-0 mt-1">
+                    <div className="w-2 h-2 rounded-full bg-amber-700" />
+                  </div>
+                  <span className="text-slate-700">Accesso privato al lago</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Experiences Section */}
+      <section id="experiences" className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h3 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              Esperienze Indimenticabili
+            </h3>
+            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+              Scopri le meraviglie del Lago di Como e dei suoi dintorni
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
+              <div className="relative h-64 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center overflow-hidden">
+                <Ship className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800')] bg-cover bg-center opacity-30" />
+              </div>
+              <CardContent className="p-6">
+                <h4 className="text-2xl font-bold text-slate-900 mb-3">
+                  Giro in Barca Privato
+                </h4>
+                <p className="text-slate-600 leading-relaxed">
+                  Esplora il lago con una barca privata. Visita le ville storiche e i pittoreschi 
+                  borghi di Bellagio, Varenna e Menaggio.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
+              <div className="relative h-64 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center overflow-hidden">
+                <Mountain className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1551632811-561732d1e306?w=800')] bg-cover bg-center opacity-30" />
+              </div>
+              <CardContent className="p-6">
+                <h4 className="text-2xl font-bold text-slate-900 mb-3">
+                  Trekking Panoramico
+                </h4>
+                <p className="text-slate-600 leading-relaxed">
+                  Percorsi escursionistici mozzafiato tra le montagne con guide esperte. 
+                  Dal sentiero del viandante alle vette più panoramiche.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
+              <div className="relative h-64 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center overflow-hidden">
+                <Sparkles className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=800')] bg-cover bg-center opacity-30" />
+              </div>
+              <CardContent className="p-6">
+                <h4 className="text-2xl font-bold text-slate-900 mb-3">
+                  Eventi & Fuochi d'Artificio
+                </h4>
+                <p className="text-slate-600 leading-relaxed">
+                  Vivi gli spettacolari eventi stagionali del lago, inclusi i famosi fuochi 
+                  d'artificio e festival culturali.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
+              <div className="relative h-64 bg-gradient-to-br from-amber-400 to-amber-600 flex items-center justify-center overflow-hidden">
+                <Home className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800')] bg-cover bg-center opacity-30" />
+              </div>
+              <CardContent className="p-6">
+                <h4 className="text-2xl font-bold text-slate-900 mb-3">
+                  Ville Storiche
+                </h4>
+                <p className="text-slate-600 leading-relaxed">
+                  Visita le magnifiche ville storiche: Villa Carlotta, Villa del Balbianello, 
+                  Villa Melzi con i loro giardini botanici.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
+              <div className="relative h-64 bg-gradient-to-br from-cyan-400 to-cyan-600 flex items-center justify-center overflow-hidden">
+                <Waves className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1530870110042-98b2cb110834?w=800')] bg-cover bg-center opacity-30" />
+              </div>
+              <CardContent className="p-6">
+                <h4 className="text-2xl font-bold text-slate-900 mb-3">
+                  Sport Acquatici
+                </h4>
+                <p className="text-slate-600 leading-relaxed">
+                  Windsurf, kayak, paddleboard e sci d'acqua. Attrezzatura disponibile 
+                  e istruttori certificati su richiesta.
+                </p>
+              </CardContent>
+            </Card>
+
+            <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
+              <div className="relative h-64 bg-gradient-to-br from-rose-400 to-rose-600 flex items-center justify-center overflow-hidden">
+                <Wine className="w-20 h-20 text-white/90 group-hover:scale-110 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800')] bg-cover bg-center opacity-30" />
+              </div>
+              <CardContent className="p-6">
+                <h4 className="text-2xl font-bold text-slate-900 mb-3">
+                  Degustazioni Enogastronomiche
+                </h4>
+                <p className="text-slate-600 leading-relaxed">
+                  Tour nelle cantine locali e ristoranti stellati Michelin. Chef privato 
+                  disponibile per cene esclusive in villa.
+                </p>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Call to Action */}
+      <section className="py-20 bg-gradient-to-br from-slate-900 via-amber-900 to-slate-900 text-white relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=1920')] bg-cover bg-center opacity-20" />
+        <div className="max-w-4xl mx-auto px-6 text-center relative z-10">
+          <h3 className="text-4xl md:text-5xl font-bold mb-6">
+            Pronto per la Tua Fuga di Lusso?
+          </h3>
+          <p className="text-xl mb-10 text-slate-200">
+            Contattaci per prenotare la tua esperienza esclusiva sul Lago di Como
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="bg-amber-600 hover:bg-amber-700 text-white text-lg px-8 py-6">
+              <Calendar className="mr-2 w-5 h-5" />
+              Richiedi Disponibilità
+            </Button>
+            <Button size="lg" variant="outline" className="border-2 border-white text-white hover:bg-white/10 text-lg px-8 py-6">
+              Scarica Brochure
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Footer */}
+      <footer className="bg-slate-900 text-white py-12">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid md:grid-cols-3 gap-8 mb-8">
+            <div>
+              <div className="flex items-center gap-2 mb-4">
+                <Home className="w-6 h-6 text-amber-400" />
+                <h5 className="text-xl font-bold">Villa Serenità</h5>
+              </div>
+              <p className="text-slate-400">
+                Lusso esclusivo sul Lago di Como
+              </p>
+            </div>
+            <div>
+              <h6 className="font-bold mb-4">Contatti</h6>
+              <p className="text-slate-400 mb-2">info@villaserenita.com</p>
+              <p className="text-slate-400">+39 031 123 4567</p>
+            </div>
+            <div>
+              <h6 className="font-bold mb-4">Seguici</h6>
+              <p className="text-slate-400">Instagram | Facebook | Pinterest</p>
+            </div>
+          </div>
+          <div className="border-t border-slate-800 pt-8 text-center text-slate-400">
+            <p>© 2025 Villa Serenità. Tutti i diritti riservati.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+  );
 }
