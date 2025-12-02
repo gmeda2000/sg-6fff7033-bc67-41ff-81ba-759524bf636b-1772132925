@@ -239,8 +239,8 @@ export default function HomePage() {
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
               <div className="relative h-64 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1551632811-561732d1e306?w=800" 
-                  alt="Trekking" 
+                  src="/greenway-lago-como-kaAH--trecking.jpg" 
+                  alt="Trekking panoramico Greenway Lago di Como" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-green-900/60 to-transparent" />
@@ -261,40 +261,19 @@ export default function HomePage() {
               <div className="relative h-64 overflow-hidden">
                 <img 
                   src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?w=800" 
-                  alt="Fuochi d'artificio" 
+                  alt="Trekking" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-purple-900/60 to-transparent" />
-                <Sparkles className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
+                <div className="absolute inset-0 bg-gradient-to-t from-green-900/60 to-transparent" />
+                <Mountain className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
-                  Eventi & Fuochi d'Artificio
+                  Trekking Panoramico
                 </h4>
                 <p className="text-slate-600 leading-relaxed">
-                  Vivi gli spettacolari eventi stagionali del lago, inclusi i famosi fuochi 
-                  d'artificio e festival culturali.
-                </p>
-              </CardContent>
-            </Card>
-
-            <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
-              <div className="relative h-64 overflow-hidden">
-                <img 
-                  src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800" 
-                  alt="Ville storiche" 
-                  className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-amber-900/60 to-transparent" />
-                <Home className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-16 h-16 text-white/90" />
-              </div>
-              <CardContent className="p-6">
-                <h4 className="text-2xl font-bold text-slate-900 mb-3">
-                  Ville Storiche
-                </h4>
-                <p className="text-slate-600 leading-relaxed">
-                  Visita le magnifiche ville storiche: Villa Carlotta, Villa del Balbianello, 
-                  Villa Melzi con i loro giardini botanici.
+                  Percorsi escursionistici mozzafiato tra le montagne con guide esperte. 
+                  Dal sentiero del viandante alle vette più panoramiche.
                 </p>
               </CardContent>
             </Card>
