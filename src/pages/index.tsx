@@ -322,7 +322,7 @@ export default function HomePage() {
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
               <div className="relative h-64 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1580655653885-65763b2597d0?w=1200" 
+                  src="/villa-storica.jpg" 
                   alt="Ville storiche Lago di Como" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
