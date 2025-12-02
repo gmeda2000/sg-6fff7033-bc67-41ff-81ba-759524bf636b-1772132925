@@ -5,6 +5,8 @@ import Link from "next/link";
 import { BookingCard } from "@/components/BookingCard";
 import { Gallery } from "@/components/Gallery";
 import { LocationMap } from "@/components/LocationMap";
+import { AmenitiesSection } from "@/components/AmenitiesSection";
+import { TestimonialsSection } from "@/components/TestimonialsSection";
 
 export default function HomePage() {
   return (
@@ -147,6 +149,9 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Amenities Section */}
+      <AmenitiesSection />
+
       {/* Experiences Section */}
       <section id="experiences" className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-6">
@@ -255,6 +260,46 @@ export default function HomePage() {
                 </p>
               </CardContent>
             </Card>
+          </div>
+        </div>
+      </section>
+
+      {/* Testimonials Section */}
+      <TestimonialsSection />
+
+      {/* Gallery Section */}
+      <section id="gallery" className="py-20 bg-slate-50">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="text-center mb-16">
+            <h3 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+              Galleria Fotografica
+            </h3>
+            <p className="text-xl text-slate-600 max-w-2xl mx-auto">
+              Scopri ogni angolo di questa meravigliosa proprietà
+            </p>
+          </div>
+          <Gallery />
+        </div>
+      </section>
+
+      {/* Booking & Location Section */}
+      <section className="py-20 bg-white">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="grid lg:grid-cols-3 gap-12">
+            <div className="lg:col-span-2">
+              <div className="mb-12">
+                <h3 className="text-4xl md:text-5xl font-bold text-slate-900 mb-4">
+                  Posizione Strategica
+                </h3>
+                <p className="text-xl text-slate-600">
+                  Nel cuore del Lago di Como, vicino alle principali attrazioni
+                </p>
+              </div>
+              <LocationMap />
+            </div>
+            <div>
+              <BookingCard />
+            </div>
           </div>
         </div>
       </section>
