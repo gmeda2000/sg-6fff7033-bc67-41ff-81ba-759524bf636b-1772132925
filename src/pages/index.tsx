@@ -218,8 +218,8 @@ export default function HomePage() {
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
               <div className="relative h-64 overflow-hidden">
                 <img 
-                  src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=800" 
-                  alt="Giro in barca" 
+                  src="/Lead-Riva-boat.jpg" 
+                  alt="Giro in barca privato Riva" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-blue-900/60 to-transparent" />
