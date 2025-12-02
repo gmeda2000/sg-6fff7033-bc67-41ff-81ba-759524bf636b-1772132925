@@ -276,8 +276,8 @@ export default function HomePage() {
             <Card className="group hover:shadow-2xl transition-all duration-300 border-0 overflow-hidden">
               <div className="relative h-64 overflow-hidden">
                 <img 
-                  src="/copertina-2-1-panorama.jpg" 
-                  alt="Panorami mozzafiato Lago di Como" 
+                  src="/greenway-lago-como-kaAH--trecking.jpg" 
+                  alt="Greenway del Lago di Como" 
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-300"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-green-900/60 to-transparent" />
@@ -285,11 +285,11 @@ export default function HomePage() {
               </div>
               <CardContent className="p-6">
                 <h4 className="text-2xl font-bold text-slate-900 mb-3">
-                  Trekking Panoramico
+                  Greenway del Lago a 20mt
                 </h4>
                 <p className="text-slate-600 leading-relaxed">
-                  Percorsi escursionistici mozzafiato tra le montagne con guide esperte. 
-                  Dal sentiero del viandante alle vette più panoramiche.
+                  A soli 20 metri dalla villa, la famosa Greenway del Lago ti aspetta per passeggiate 
+                  panoramiche mozzafiato lungo il litorale del Lago di Como.
                 </p>
               </CardContent>
             </Card>

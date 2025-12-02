@@ -1,4 +1,3 @@
-
 import { Wifi, Utensils, Wind, ShieldCheck, Tv, Coffee, Bath, Bed, ParkingCircle } from "lucide-react";
 
 const amenities = [
@@ -26,11 +25,6 @@ const amenities = [
     icon: Bath,
     title: "Bagni Moderni",
     description: "3.5 bagni completamente ristrutturati"
-  },
-  {
-    icon: Tv,
-    title: "Smart TV",
-    description: "Intrattenimento con Netflix e streaming"
   },
   {
     icon: ParkingCircle,
